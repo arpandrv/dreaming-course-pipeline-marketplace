@@ -30,9 +30,9 @@ When extraction needs extra tooling, read ../dreaming-course-process/SKILL.md on
 
 When the teaching intent is sufficiently clear, reflect back the learning goal, candidate concept, misconception, desired shift and key constraints. Invite correction in the same exchange; if these were already explicitly supplied, do not add a redundant confirmation gate.
 
-Read ../dreaming-course-blueprint/SKILL.md and ../../references/teaching-story.md to co-develop the requested lecture or story. Keep this lecturer-facing conversation continuous. Draft only as far as current answers support, label tentative choices and revise with feedback. The result can be a lecture outline, full narrative, teaching script, questions or activities; images and slides are not assumed.
+Read ../dreaming-course-blueprint/SKILL.md and ../../references/teaching-story.md to co-develop the requested lecture or story. For a story, use the Living Story loop: one meaningful decision, a short provisional episode, participant review, then the next episode. Do not gather every detail first or jump straight from the interview to a complete story. Keep this lecturer-facing conversation continuous. The result can be a lecture outline, narrative, teaching script, questions or activities; images and slides are not assumed.
 
-A topic-only request with missing teaching context starts with questions, not a finished invented lecture. A detailed brief or explicit request to draft with stated assumptions can proceed without an interview ritual.
+A topic-only request with missing teaching context starts with questions, not a finished invented lecture. Reuse a detailed brief without an interview ritual; an explicit request for a complete draft can bypass incremental drafting with assumptions labelled. Neither mode requires animals, group totems, course-wide coverage or uploaded files.
 
 ## Optional production, only when requested
 

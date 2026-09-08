@@ -53,10 +53,12 @@ These commands match the inspected Codex CLI. See the [official plugin documenta
 
 1. Ask one or two relevant questions and wait, using answers already given.
 2. Clarify the learning difficulty, candidate threshold concept, misconception and evidence of understanding with the lecturer.
-3. Co-write and revise the requested lecture/story/script/activities. No fixed questionnaire or mandatory slide structure.
+3. Co-write the requested lecture/story/script/activities. For a story, choose what happens next together, review a short provisional episode, then update the continuous Living Story. No fixed questionnaire or mandatory slide structure.
 4. Make illustrations, prompts or a deck only when requested. A standalone lecture needs no original slide anchors.
 
-Original educational fiction is labelled; the bundled Dharawal transcriptions remain unchanged, optional attributed references. Stories must explain through meaningful events and a clear conceptual bridge, not scenery with slogans.
+The story returns to earlier decisions and their consequences, checks the analogy's technical mechanism, and reaches a co-created ending. A short standalone story can aim for 400–600 words; a lecture is not limited to that length. You can explicitly ask for a complete provisional draft instead of working episode by episode. Place, animal characters and represented groups are optional and chosen with you, not assigned cultural meanings.
+
+Original educational fiction is labelled; the bundled Dharawal transcriptions remain unchanged, optional attributed references. Example stories inform structure and pacing, not cultural authority or permission. This plugin does not claim Elder endorsement. Stories must explain through meaningful events and a clear conceptual bridge, not scenery with slogans. Pending story edits do not silently become final images or slides.
 
 ## Optional tools
 

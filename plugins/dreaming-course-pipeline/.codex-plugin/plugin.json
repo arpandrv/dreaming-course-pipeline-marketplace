@@ -1,6 +1,6 @@
 {
   "name": "dreaming-course-pipeline",
-  "version": "0.2.0+codex.20260908135023",
+  "version": "0.2.0+codex.20260908140557",
   "description": "Lecturer-first story-led teaching design through questions and answers, with optional reference files, illustrations and PowerPoint output.",
   "author": {
     "name": "Dreaming Course Pipeline contributors"
@@ -9,7 +9,7 @@
   "interface": {
     "displayName": "Dreaming Course Pipeline",
     "shortDescription": "Develop lectures from the lecturer's answers.",
-    "longDescription": "Start a conversation about threshold concepts, misconceptions and learning goals. Co-create lectures, stories, scripts and activities. Files provide optional context; images and PowerPoints are optional requested outputs, not a mandatory slide pipeline.",
+    "longDescription": "Start a conversation about threshold concepts, misconceptions and learning goals. Co-create lectures, scripts and activities, or build a Living Story through short reviewed episodes and a meaningful ending. Files provide optional context; images and PowerPoints are optional requested outputs, not a mandatory slide pipeline.",
     "developerName": "Dreaming Course Pipeline contributors",
     "category": "Productivity",
     "capabilities": [

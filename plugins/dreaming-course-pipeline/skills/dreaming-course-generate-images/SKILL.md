@@ -11,7 +11,7 @@ Use the user's available image-generation capability and applicable instructions
 
 ## Generate the requested scenes
 
-Read the current lecture/story and scene prompts. Use standalone scene order unless explicit deck augmentation was requested. Original anchors and insertion_plan.json apply only to that optional mode.
+Read the current agreed lecture/Living Story and scene prompts, keeping any pending episode or revision out of production unless a partial-draft preview was explicitly requested. Illustrate the agreed events and recurring roles; do not substitute a new plot, invented cultural symbolism or decorative slogans. Use standalone scene order unless explicit deck augmentation was requested. Original anchors and insertion_plan.json apply only to that optional mode.
 
 Send only visual direction, character designs and exact visible text to generation. Do not send the entire blueprint as printable instructions: presenter notes, source identifiers, pedagogical rationale and placement are metadata. Print approved passages once and completely, not slogans in place of the story. Repeat stable character descriptions or use supported reference images.
 
