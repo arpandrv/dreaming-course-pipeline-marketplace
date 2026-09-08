@@ -1,7 +1,7 @@
 interface:
-  display_name: "Dreaming Course: Generate Images"
-  short_description: "Generate and iteratively review slide images"
-  default_prompt: "Use $dreaming-course-generate-images to generate and iteratively review images from the accepted blueprint."
+  display_name: "Dreaming Course: Illustrate Story"
+  short_description: "Illustrate and revise requested teaching scenes"
+  default_prompt: "Use $dreaming-course-generate-images to illustrate the reviewed scenes I requested, without automatically building a deck."
 
 policy:
   allow_implicit_invocation: false

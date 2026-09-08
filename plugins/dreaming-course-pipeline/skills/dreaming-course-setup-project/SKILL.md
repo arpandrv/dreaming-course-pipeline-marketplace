@@ -1,25 +1,14 @@
 ---
 name: dreaming-course-setup-project
-description: After dependency preflight passes, create and verify the protected working copy for a new Dreaming-inspired course-production project, then automatically hand it to organization.
+description: Save a lecturer's teaching-design work and protect selected source files when a local project folder is requested; no files or technical preflight are required.
 ---
 
-# Stage 1 - Create Working Copy
+# Optional saved workspace
 
-Read `../../references/pipeline-contract.md` completely before acting.
+Read ../../references/pipeline-contract.md. Use only when the lecturer wants saved artifacts or a requested file operation needs a working copy. Otherwise continue ../dreaming-course/SKILL.md without creating folders.
 
-## Precondition
+Use the selected output directory or an unambiguous permitted workspace. Create only useful files/folders, such as teaching_brief.md and lecture.md; do not require an input deck or create the former numbered production tree.
 
-Require a Stage 0 handoff containing `dependency_preflight_passed: true`, operating system, verified PowerPoint automation method, Python executable, version, and successful package results. If this skill is invoked directly without that evidence, do not create a project. Spawn a fresh agent to invoke `$dreaming-course-preflight`, pass it the selected source path or current working context, and wait for its verified result. If delegation is unavailable, read/run preflight locally under the shared contract before setup.
+Read source attachments in place when safe. Before a requested destructive/editing operation, copy the selected originals into a protected source folder and verify relative paths, sizes and SHA-256. Do not copy an entire unrelated directory, move originals or overwrite existing work. Shell/stdlib file operations do not require the full Python library set.
 
-## Create and verify
-
-1. Identify the professor's source dump from the user's selection or the single unambiguous candidate in the current workspace. Ask only if multiple plausible folders exist.
-2. Create a clearly named project folder outside the source dump and build the standard project structure from the contract. Use Python's `pathlib`, `shutil`, and `json` modules for deterministic local filesystem work.
-3. Copy every source file and subdirectory into `00_source_original/`. Preserve filenames, extensions, relative paths, and bytes. Never move, rename, normalize, or edit the source dump.
-4. Initialize `pipeline_state.json` from the contract. Set `project_name`, `dependencies_verified: true`, `operating_system`, `powerpoint_automation_method`, `python_executable`, and `dependency_versions` from the verified Stage 0 handoff.
-5. Compare source and copy by relative path, file count, byte size, and SHA-256 using Python's `hashlib`. Record discrepancies and copy errors.
-6. Set `source_copy_created` to true only when the copy is complete and exact. Record the source path, project path, count, verification result, and timestamp.
-
-## Automatic handoff
-
-After successful verification, follow the contract's agent handoff protocol. Spawn a fresh agent and instruct it to invoke `$dreaming-course-organize`. Include the absolute project root, verified `source_copy_created: true`, source/copy inventory details, and any warnings. Use the shared contract's local-continuation fallback only if delegation is unavailable; do not ask the user to start Stage 2 manually.
+Retain existing project artifacts when resuming, but follow the current lecturer brief rather than automatically resuming old stage flags. Record where work is saved and return to the conversation. Do not automatically organize, process or delegate.

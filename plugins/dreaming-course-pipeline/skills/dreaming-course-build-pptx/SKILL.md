@@ -1,30 +1,24 @@
 ---
 name: dreaming-course-build-pptx
-description: Insert reviewed story slides into preserved teaching decks, retain original order and notes, render and verify the result, and deliver the final PowerPoint.
+description: Create an explicitly requested PowerPoint from a reviewed lecturer-led plan, or augment an existing deck only when asked, preserving sources and verifying the result.
 ---
 
-# Stage 6 — Insert story slides and verify
+# Optional PowerPoint output
 
-Read ../../references/pipeline-contract.md, ../../references/powerpoint-rendering.md and ../../references/execution-permissions.md completely.
+Read ../../references/pipeline-contract.md. Require an explicit PowerPoint request and reviewed lecture content/slide plan. No source deck, processed-files flag or generated images are mandatory. Images, if used, must be the reviewed current candidates.
 
-Require dependencies_verified, blueprint_approved and images_approved. Read insertion_plan.json and image_manifest.md. Validate every anchor and one current image per insertion.
+Use ../dreaming-course-preflight/SKILL.md only for the actual missing assembly/QA tools. Read ../../references/powerpoint-rendering.md and ../../references/execution-permissions.md when rendering.
 
-## Preserve the original lecture
+## Choose the requested output, not the old workflow
 
-For PPTX, open a copied original with python-pptx and add only reviewed image slides before their original targets. Preserve source slide objects, notes, masters, relationships and order: do not rebuild the lecture from screenshots. Record original slide identities BEFORE inserting so additions cannot shift later anchors.
+For a new lecture deck, create slide_plan.md from the reviewed lecture if not already present: complete slide order, titles, visible content, presenter notes, questions/answers and optional image IDs. Do not invent source anchors. Use python-pptx for editable text/layouts and embed accepted artwork only where planned. Preserve the full story and conceptual explanation; avoid recreating every slide as generated art.
 
-Use a suitable blank layout and original deck dimensions. Preserve image aspect ratio without cropping; letterbox unobtrusively when ratios differ. Reorder added slides relative to original slide IDs/relationships; do not splice arbitrary XML across presentations. Verify round-trip fidelity because python-pptx cannot guarantee preservation of every Office feature. Report unsupported loss instead of claiming originals are intact.
+For explicitly requested augmentation, inspect the actual source deck and approved insertion_plan.json. Run scripts/validate_insertions.py, then add reviewed insertion slides to a copied original using stable original slide identities. Preserve original order, notes, masters and relationships. Never infer augmentation merely because a deck was uploaded for context. Check round-trip feature fidelity; do not silently flatten editable originals. Multiple decks default to separate outputs unless merging is explicitly requested and supported. PDF original pages are non-editable images and must be disclosed as such.
 
-Keep original notes unchanged. Set each inserted slide's notes to its approved Narration, including the final verbal academic handoff.
+Match requested dimensions; preserve image aspect ratio without clipping important text. Save to the chosen output folder without overwriting originals or earlier deliverables. Put approved presenter narration in speaker notes.
 
-PDF lecture pages may be embedded unchanged as image slides; disclose they are not editable. For multiple PPTX inputs, default to one augmented deck per source to preserve dimensions/features. Combine only if the professor requests an order and a faithful supported merge is available; never silently flatten decks to simplify merging.
+## Verify and return
 
-Save 05_output/final_deck.pptx for one source or named per-source outputs. Never overwrite original inputs or earlier delivered decks without authorization.
+Check slide count/order against the actual chosen plan, complete visible wording, notes, images and valid package relationships. For augmentation also check original-to-final mapping and original visual fidelity. Render with Windows PowerPoint COM, Mac AppleScript or Linux LibreOffice as documented and inspect final slides. Do not claim visual QA if no renderer is available; report the limitation, preserving any structurally verified output for review.
 
-## QA and delivery
-
-Render through the verified platform route. Require final count = original count + approved insertions per source. Verify anchors/order, no stale candidates, notes, aspect ratio and OOXML relationships. Compare final renders of original slides with pre-insertion renders using the same renderer/dimensions; visually resolve differences. Inspect insertions for complete text, continuity, readable scenes and explicit concept payoff. Pillow/numpy/OpenCV and OCR provide evidence, not a substitute for inspection.
-
-Write qa_report.md and final_manifest.md with source hashes, original-to-final mapping, insertion/image hashes, notes checks, renderer/version and limitations. Fix assembly defects and rerun checks. Return image-content changes for professor review instead of silently altering accepted art.
-
-Set pptx_built after assembly and final_qa_passed only after required checks pass. Deliver files and QA results with retained-editability limitations. End automatic routing and handle open-ended follow-up.
+Record QA evidence, selected images, output paths and relevant tool versions in qa_report.md. Fix assembly defects; return substantive content/image changes to lecturer review. Deliver the requested deck and limitations. Do not trigger another workflow.

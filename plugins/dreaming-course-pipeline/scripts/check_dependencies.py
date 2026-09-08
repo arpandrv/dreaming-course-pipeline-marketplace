@@ -40,9 +40,16 @@ DEPENDENCIES = (
 )
 
 
-def applicable_dependencies() -> list[Dependency]:
+def applicable_dependencies(packages=None) -> list[Dependency]:
     is_windows = platform.system() == "Windows"
-    return [item for item in DEPENDENCIES if not item.windows_only or is_windows]
+    available = [item for item in DEPENDENCIES if not item.windows_only or is_windows]
+    if packages is None:
+        return available
+    requested = set(packages)
+    known = {item.package for item in available}
+    if requested - known:
+        raise ValueError("Unknown or unsupported packages: " + ", ".join(sorted(requested - known)))
+    return [item for item in available if item.package in requested]
 
 
 def is_available(import_name: str) -> bool:
@@ -52,9 +59,9 @@ def is_available(import_name: str) -> bool:
         return False
 
 
-def inspect() -> list[dict[str, object]]:
+def inspect(packages=None) -> list[dict[str, object]]:
     results: list[dict[str, object]] = []
-    for dependency in applicable_dependencies():
+    for dependency in applicable_dependencies(packages):
         result = asdict(dependency)
         result["installed"] = is_available(dependency.import_name)
         try:
@@ -87,9 +94,18 @@ def main() -> int:
         help="Install only packages whose import cannot be found, then verify again.",
     )
     parser.add_argument("--json", action="store_true", help="Emit machine-readable JSON.")
+    parser.add_argument("--packages", nargs="+",
+                        choices=[item.package for item in DEPENDENCIES],
+                        help="Check/install only selected optional capabilities.")
     args = parser.parse_args()
+    if args.install_missing and args.packages is None:
+        parser.error("Installation requires --packages for the requested operation")
+    try:
+        applicable_dependencies(args.packages)
+    except ValueError as error:
+        parser.error(str(error))
 
-    before = inspect()
+    before = inspect(args.packages)
     missing = [str(item["package"]) for item in before if not item["installed"]]
 
     install_error = None
@@ -99,7 +115,7 @@ def main() -> int:
         except subprocess.CalledProcessError as exc:
             install_error = f"pip exited with code {exc.returncode}"
 
-    after = inspect()
+    after = inspect(args.packages)
     remaining = [str(item["package"]) for item in after if not item["installed"]]
     payload = {
         "python_executable": sys.executable,

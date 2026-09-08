@@ -1,7 +1,7 @@
 interface:
-  display_name: "Dreaming Course: Preflight"
-  short_description: "Verify Python and install pipeline dependencies"
-  default_prompt: "Use $dreaming-course-preflight to verify dependencies and start the automatic course-production pipeline."
+  display_name: "Dreaming Course: Optional Tooling"
+  short_description: "Check only tools a requested operation needs"
+  default_prompt: "Use $dreaming-course-preflight only to check the tools needed for my requested file or export operation."
 
 policy:
-  allow_implicit_invocation: true
+  allow_implicit_invocation: false

@@ -1,51 +1,51 @@
-# Teaching story and insertion plan
+# Story-led teaching from a lecturer's answers
 
-## Story first, not decoration
+## Establish the learning problem
 
-Start with the exact concept and observable operation in the source course. Choose an analogy by mechanism, not shared words. Explain story entity/action -> academic entity/operation and where that correspondence stops. "Cooperation" alone does not teach MVC.
+Use the lecturer's account of students' thinking, errors, prior knowledge and desired change. Optional materials can support factual detail but cannot replace those answers. A topic or slide heading is not itself a confirmed threshold concept. If the brief is unclear, ask the lecturer rather than reverse-engineering a concept from a deck.
 
-Default to an original educational story in a vivid connected Darwin landscape, with two or three distinct animal characters, waterways and fictional dialogue, unless the professor requests another setting. Build a goal, obstacle, failed attempt, concrete consequence, discovery and resolution. Each event causes the next. Do not merely show a successful request travelling through departments, or label unrelated animals Model/View/Controller.
+Explain the mechanism learners need to grasp, and what evidence would show they grasp it. Choose an analogy by how its actions work, not shared words. Record story action -> academic operation and where the comparison breaks. "Cooperation" does not explain MVC; a loop is not automatically recursion.
 
-For MVC demonstrate state/rules, presentation of state and input handling, tracing an interaction according to the course's MVC variant. For other concepts demonstrate their actual operations (e.g. recursion needs smaller subproblems, a base case and return/unwinding). Check the original source rather than inventing technical correspondences.
+## Write a usable lecture, not just a story preface
 
-Write the full learner-facing story before splitting it into frames. Aim for one excellent contiguous sequence at the main objective, usually 4–7 frames; add frames when necessary. Each frame normally has 35–85 words of actual narration/dialogue, not a slogan. The concatenated frame text IS the full story; a richer blueprint hidden behind short captions is not acceptable. Presenter notes supplement, not replace, learner-visible storytelling.
+Build the requested teaching experience: motivating problem, narrated events where useful, prediction/discussion, conceptual explanation, practice/transfer and a check against the initial misconception. Supply expected student answers and presenter transitions. The lecture can be delivered orally or as text without slides.
 
-Ask a concrete prediction question, then resolve it with the academic mechanism. Keep academic names out of setup frames; the final bridge may explicitly name and map the concept before the untouched teaching slide. Include the precise presenter handoff.
+For a narrative, use named characters, a purpose, obstacle, meaningful attempted action, consequences, discovery and resolution. Let causality and technical understanding determine length. Do not force a fixed number of scenes, one concept, a set animal cast or a particular location. Suggest place/characters that suit the lecturer's setting and preferences.
 
-## Provenance and visual direction
+Fictional dialogue and thought bubbles are allowed. When depicting a full story in images, ensure visible captions/dialogue carry it; do not hide the actual story in presenter notes while generating one-line quote cards. Several sentences per scene are usually needed; divide scenes for readability. A prompt-only request needs no image tool, OCR, renderer or original deck.
 
-The bundled Dharawal transcriptions are optional reference material, not a quota. Read the index and selected text fully. Use traditional material only when actual events fit without distortion; attribute it and record source-use limitations. Do not claim packaging grants unrestricted rights.
+Provide an explicit bridge between events and the concept and explain limitations. Use prediction questions whose answers depend on the mechanism, not merely the moral. For MVC distinguish state/rules, presentation and input handling according to the course variant; for recursion demonstrate smaller subproblems, a base case and returning. Check relevant subject facts rather than assigning arbitrary labels to characters.
 
-Otherwise label the first frame and source map "Original educational story", with no claim of authentic Dreaming, inherited teaching or real elders' speech. Fictional dialogue, thought bubbles and expressive scenes are allowed. Do not invent ceremonies, sacred meanings or imitate named Indigenous artists. Use specific landscape, composition, texture and colour directions rather than treating all Aboriginal art as one generic style.
+## Cultural provenance
 
-Repeat a full Character bible for each frame: names, species, stable appearance, accessories and colours. Keep it identical across a sequence unless a story event explicitly changes an attribute. Visual direction describes actions, positions, panel layout, atmosphere and caption/bubble placement. It must not repeat story text or add unapproved labels. Prioritize understandable actions and legible text over scenery.
+Bundled Dharawal transcriptions are optional attributed references. Read the index and any selected text fully; use actual source events faithfully without treating them as a quota or automatically converting them to technical allegory. Record permissions/source-use uncertainties. Bundling is not unrestricted authorization.
 
-Only the On-slide story text is printed, verbatim exactly once. All planning metadata and presenter narration remain outside the image prompt's printable text. Use 16:9 images with 5% safe margins unless source dimensions call for a matched aspect ratio.
+Original educational fiction is allowed; label it "Original educational story" in the story/deliverable, not authentic Dreaming, inherited teaching or real elders' testimony. Do not invent ceremonies or sacred meanings or imitate named Indigenous artists. Use specific visual directions (landscape, colour, texture, composition) rather than one generic Aboriginal-art style.
 
-## Artifacts
+## Optional visual plan
 
-Write source_map.md, teaching_blueprint.md and image_prompts.md directly as Markdown, not a JSON envelope required by the hosted API.
+Only create image_prompts.md or a slide plan if requested. The lecture/script itself needs neither. Use stable scene/slide IDs and a sequence/order chosen for the new lecture; an original deck is not required.
 
-Each image section is headed "## 1. Title", numbered consecutively. Include these exact single-line fields with backtick-wrapped values:
-- Placement: Between original slides X and Y in source; sequence N, frame M of K (say before slide 1 for an opening insertion).
-- Insert before source: exact organized source identifier, including relative path where filenames collide.
-- Insert before slide: original 1-based target number.
-- Narration: full presenter script (at least 35 words).
-- On-slide story text: complete learner-visible passage (normally 35–85 words).
-- Concept connection: specific operation represented and its role in the mapping.
-- Character bible: complete stable designs, repeated per frame.
-- Visual direction: scene/layout only, not extra caption text.
+For each requested illustration record:
+- Scene/slide ID and position in the new lecture.
+- Exact visible text (narration/dialogue/labels to print).
+- Presenter narration (not printed).
+- Concept connection and purpose (planning only).
+- Character bible if recurring characters are depicted.
+- Visual direction (scene/layout, not extra caption text).
 
-Format field lines as "- **Field name:**" followed by the backtick-wrapped value. Synchronize these fields with insertion_plan.json; any requested wording change updates both.
+Send only visual direction, character designs and exact visible text to image generation. Render approved words verbatim once; never print planning fields, notes or duplicated labels. Maintain character continuity and useful safe margins. Do not turn word counts into a substitute for a coherent explanation.
 
-insertion_plan.json has:
-- sources: array of {source, slide_count}, derived from processing, not guessed.
-- insertions: array in final narrative order, each {id, source, insert_before_slide, sequence, frame, frame_count, story_text, narration, concept_connection, character_bible, visual_direction}.
-- id is consecutive from 1; slide numbers are original source numbers.
-- One sequence uses one source/anchor and frames 1..frame_count in order. Do not scatter setup/payoff around unrelated lecture slides.
-- Distinct complete sequences may target later concepts.
-- All text fields contain approved full text, not file pointers.
+For a standalone deck, slide_plan.md lists ALL final slides in order, titles, exact visible content, notes and optional selected image IDs. It may include editable text/diagrams; not every slide needs generated artwork.
 
-Run scripts/validate_insertions.py PLAN before review and build. It checks structure and anchors; separately inspect narrative causality, technical accuracy, provenance and equality with Markdown. Do not treat word minimums as proof of quality.
+## Explicit augmentation only
 
-Revisions preserve unaffected text and anchors. Image-only edits preserve story text/narration unless explicitly changed by the professor; never collapse the story into slogans.
+Use original-source anchors ONLY when the lecturer explicitly asks to insert new slides into an existing deck. A context attachment is not such a request. Preserve original slides/order/notes and confirm target positions.
+
+For this optional mode, image_prompts.md uses consecutive "## N. Title" headings and backtick-valued single-line fields: Placement, Insert before source, Insert before slide, Narration, On-slide story text, Concept connection, Character bible, Visual direction (format "- **Field:**" then the value). Also save insertion_plan.json:
+- sources: [{source, slide_count}], with actual original counts.
+- insertions: [{id, source, insert_before_slide, sequence, frame, frame_count, story_text, narration, concept_connection, character_bible, visual_direction}].
+- IDs start at 1; each sequence is contiguous at one actual 1-based original anchor with frames 1..frame_count. Use full passages/scripts, at least 35 words for this narrative insertion template.
+- Run scripts/validate_insertions.py only in this explicit mode, not for lectures, standalone decks or prompt-only work.
+
+Revise affected content with the lecturer. Image-only feedback leaves story/narration unchanged unless requested; regenerate only the selected image. Keep optional production decisions separate from content approval.

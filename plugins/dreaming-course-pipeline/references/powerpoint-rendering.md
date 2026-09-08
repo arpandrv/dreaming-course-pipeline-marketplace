@@ -1,6 +1,6 @@
 # Local PowerPoint Rendering
 
-Use this reference in Stage 0, Stage 3, and Stage 6 whenever PowerPoint must be probed or a PPTX must be rendered. Read `execution-permissions.md` first. Select the route recorded in pipeline_state.json: Windows COM, macOS AppleScript, or Linux LibreOffice headless. Never substitute a Codex PowerPoint/Presentations connector, computer use, GUI clicking, browser automation, or a cloud converter.
+Use this reference only for a requested PPTX render or final visual QA, not to begin a lecturer conversation or read selectable text. Read `execution-permissions.md` first. Select and record the relevant local route in the technical notes (or existing project state): Windows COM, macOS AppleScript, or Linux LibreOffice headless. Never substitute a Codex PowerPoint/Presentations connector, computer use, GUI clicking, browser automation, or a cloud converter.
 
 ## Shared invariants
 
@@ -15,7 +15,7 @@ Use this reference in Stage 0, Stage 3, and Stage 6 whenever PowerPoint must be 
 
 ## Windows route
 
-Use the Stage 0-verified `pywin32` package and the exact pipeline Python. Run every COM command through Codex's outside-sandbox/elevated execution path in the user's normal desktop session. This is required even if a sandboxed probe appears worth trying; a sandbox may lack the interactive logon context that Office COM requires.
+Use the operation-verified `pywin32` package and the exact pipeline Python. Run every COM command through Codex's outside-sandbox/elevated execution path in the user's normal desktop session. This is required even if a sandboxed probe appears worth trying; a sandbox may lack the interactive logon context that Office COM requires.
 
 The helper must call `pythoncom.CoInitialize()`, create an isolated `PowerPoint.Application` with `win32com.client.DispatchEx`, disable macros where supported, keep the application non-visible, and open the copied PPTX read-only and without a presentation window. Export directly with `presentation.Export(output_folder, "PNG", width, height)`. Use `1600 x 900` for a 16:9 deck; for a different source aspect ratio, derive the height from `presentation.PageSetup.SlideWidth` and `SlideHeight` instead of stretching the slide. Normalize PowerPoint's generated filenames into the pipeline's `slide_NNN.png` convention only after confirming a complete export.
 

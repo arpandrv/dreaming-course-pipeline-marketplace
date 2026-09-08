@@ -1,3 +1,5 @@
+# Optional capability inventory; not required for the lecturer conversation.
+# Install only packages needed by the requested file/production operation.
 python-pptx
 lxml
 pywin32; sys_platform == "win32"

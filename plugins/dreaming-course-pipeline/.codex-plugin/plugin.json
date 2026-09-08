@@ -1,24 +1,24 @@
 {
   "name": "dreaming-course-pipeline",
-  "version": "0.2.0+codex.20260905091649",
-  "description": "Local insertion-only course production with complete teaching stories, professor reviews and preserved lecture slides.",
+  "version": "0.2.0+codex.20260908135023",
+  "description": "Lecturer-first story-led teaching design through questions and answers, with optional reference files, illustrations and PowerPoint output.",
   "author": {
     "name": "Dreaming Course Pipeline contributors"
   },
   "skills": "./skills/",
   "interface": {
     "displayName": "Dreaming Course Pipeline",
-    "shortDescription": "Add complete teaching stories to existing slides.",
-    "longDescription": "Seven linked skills prepare local sources, write and review causal teaching stories, illustrate only new insertion slides, revise selected images and verify augmented PowerPoints. Supports Windows, macOS and Linux.",
+    "shortDescription": "Develop lectures from the lecturer's answers.",
+    "longDescription": "Start a conversation about threshold concepts, misconceptions and learning goals. Co-create lectures, stories, scripts and activities. Files provide optional context; images and PowerPoints are optional requested outputs, not a mandatory slide pipeline.",
     "developerName": "Dreaming Course Pipeline contributors",
     "category": "Productivity",
     "capabilities": [
-      "Dependency preflight and scoped local execution",
-      "Windows/Mac PowerPoint and Linux LibreOffice rendering",
-      "Complete original teaching stories with optional attributed references",
-      "Insertion-only slide plans and iterative professor review",
-      "Preserved original lecture slides and notes"
+      "Lecturer-led questions and adaptive follow-up",
+      "Threshold concepts and student misconceptions",
+      "Optional files as teaching context",
+      "Collaborative lecture, story and activity design",
+      "Optional illustrations and PowerPoint export"
     ],
-    "defaultPrompt": "Use $dreaming-course-preflight to verify dependencies and start the automatic Dreaming Course Pipeline from my course materials."
+    "defaultPrompt": "Use $dreaming-course to help me develop a lecture by asking about my students, their difficulties and the concepts I want them to understand. Files are optional context."
   }
 }

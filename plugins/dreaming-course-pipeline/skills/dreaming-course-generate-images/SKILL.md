@@ -1,28 +1,28 @@
 ---
 name: dreaming-course-generate-images
-description: Illustrate only approved narrative insertions, inspect full story text and continuity, and revise selected images through professor review before deck assembly.
+description: Generate or revise requested illustrations for a lecturer-reviewed story or lecture, without requiring an uploaded deck or automatically creating a PowerPoint.
 ---
 
-# Stage 5 — Illustrate, review and revise
+# Optional illustrations and image review
 
-Read ../../references/pipeline-contract.md and ../../references/teaching-story.md completely. Require blueprint_generated and blueprint_approved. Read the approved plan and prompts; use recorded Python for QA.
+Read ../../references/pipeline-contract.md and ../../references/teaching-story.md. Require an actual request for images and reviewed scene content, not file-processing flags. Prompt-only requests stop at prompts.
 
-## Production boundary
+Use the user's available image-generation capability and applicable instructions. If unavailable, provide the requested prompts or report the image-specific limitation; do not stop teaching discussion or install unrelated plugins.
 
-Generate ONLY new insertion images, not original lecture slides. Use the available Codex image-generation capability and its applicable instructions. If unavailable, report the capability blocker; do not substitute quote cards or Python-drawn story art.
+## Generate the requested scenes
 
-Send only exact On-slide story text, Character bible, Visual direction, aspect ratio and rendering constraints to generation. Do NOT send an entire blueprint section as print instructions: placement, narration, concept connection, IDs and review notes are metadata. Render the approved passage verbatim exactly once. Add no duplicated arrow text, unrequested checkmarks, extra characters or academic labels. Visual direction specifies composition, not extra captions.
+Read the current lecture/story and scene prompts. Use standalone scene order unless explicit deck augmentation was requested. Original anchors and insertion_plan.json apply only to that optional mode.
 
-Repeat complete character designs each time and use supported reference images for continuity. Keep setup narrative and the approved final bridge explicit. Use readable panels, captions and attributed speech bubbles, not scenery with a slogan.
+Send only visual direction, character designs and exact visible text to generation. Do not send the entire blueprint as printable instructions: presenter notes, source identifiers, pedagogical rationale and placement are metadata. Print approved passages once and completely, not slogans in place of the story. Repeat stable character descriptions or use supported reference images.
 
-Save slide_NNN.png in the single flat 04_images/ folder using insertion IDs. Inspect every candidate for complete text, readability, meaning, clipping, stable characters and prompt compliance. Use Pillow for dimensions, numpy/OpenCV for image checks and PaddleOCR as exact-text evidence; resolve OCR differences visually. Retry obvious technical failures only a bounded number of times, then report remaining issues. Never silently change approved wording.
+Save candidates in one images/ folder (reuse an existing project's 04_images/ if present), named scene_001.png or existing stable IDs. Inspect text, meaning, clipping, continuity and requested changes. Use existing image inspection first, Pillow for dimensions if needed, OCR only when genuinely useful. Read ../dreaming-course-preflight/SKILL.md only for missing tools required by a specific check.
 
-Write image_manifest.md with insertion ID, anchor, full prompt reference, current filename, revisions and QA evidence. Set images_generated only after the required set exists and is inspected.
+Maintain image_manifest.md with scene IDs, prompt reference, current candidate and review status. Agent technical QA is not professor approval. Use bounded retries for generation failures.
 
-## Professor review and targeted revision
+## Revise with the lecturer
 
-Show ordered insertions with placements and ask for changes or permission to build. Agent inspection is not approval.
+Show requested scenes in order and ask what should change. For a revision, inspect the current image, original production prompt and feedback. Update only that prompt, preserve unchanged story text/narration/scene placement and recreate just that image. Save new_scene_001.png, new1_scene_001.png, etc. using the same naming family as its original. Keep previous versions and update the manifest's selected file. Review again.
 
-For each requested change, open the current image, read its actual production prompt and feedback, revise only that prompt, synchronize image_prompts.md and insertion_plan.json, and recreate only that image. Preserve story text, narration, character identity and anchor unless the user requests a change. Save new_slide_NNN.png, then new1_slide_NNN.png, new2_slide_NNN.png, etc.; keep previous candidates. Inspect the revision, update the current-file pointer and ask again. Do not regenerate the whole sequence for one-image feedback or create extra review folders.
+If a revision changes the teaching meaning, bring that change back to the lecturer. Record acceptance and any limitations.
 
-If content changes affect story/mapping, return those changes to blueprint review. Record clear build approval and timestamp in image_review.md, set images_approved true and hand off to dreaming-course-build-pptx with current mapping, anchors, source counts and accepted limitations.
+Do not automatically build a PPTX when images are accepted. If the lecturer specifically requested a PowerPoint and approves these images for it, read ../dreaming-course-build-pptx/SKILL.md; otherwise deliver the images and return to the teaching conversation.

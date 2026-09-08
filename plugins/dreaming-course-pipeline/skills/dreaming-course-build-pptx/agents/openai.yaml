@@ -1,7 +1,7 @@
 interface:
-  display_name: "Dreaming Course: Build PPTX"
-  short_description: "Assemble, render, and QA the final deck"
-  default_prompt: "Use $dreaming-course-build-pptx to insert reviewed story slides into preserved teaching decks and verify them through the configured local renderer."
+  display_name: "Dreaming Course: Export PowerPoint"
+  short_description: "Build a requested deck from a reviewed lecture"
+  default_prompt: "Use $dreaming-course-build-pptx to create the PowerPoint I requested from our reviewed lecture plan."
 
 policy:
   allow_implicit_invocation: false

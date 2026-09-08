@@ -1,7 +1,7 @@
 interface:
-  display_name: "Dreaming Course: Setup Project"
-  short_description: "Create and verify a protected working copy"
-  default_prompt: "Use $dreaming-course-setup-project after dependency preflight to create a protected course-project copy."
+  display_name: "Dreaming Course: Save Work"
+  short_description: "Save teaching work without a compulsory pipeline"
+  default_prompt: "Use $dreaming-course-setup-project to save our teaching work in a local folder and preserve any selected sources."
 
 policy:
   allow_implicit_invocation: false

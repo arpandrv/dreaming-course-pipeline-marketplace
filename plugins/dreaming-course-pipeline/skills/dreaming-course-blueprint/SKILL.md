@@ -1,32 +1,26 @@
 ---
 name: dreaming-course-blueprint
-description: Write and iteratively review complete teaching stories and insertion-only slide prompts grounded in processed course concepts, without redesigning original slides.
+description: Co-write and revise a lecture, teaching story, script and learning activities from the lecturer's answers, using uploaded materials only as optional context.
 ---
 
-# Stage 4 — Story blueprint and professor review
+# Co-design the lecture
 
-Read ../../references/pipeline-contract.md and ../../references/teaching-story.md completely. Require verified dependencies and processed sources.
+Read ../../references/pipeline-contract.md and ../../references/teaching-story.md completely. No processed-files flag, Python environment, deck or insertion plan is required.
 
-Inspect rendered teaching slides, extracted text, speaker notes and processing_manifest.md. Read the bundled story index and any selected story in full. Professors need not supply the library again; do not force a traditional story onto an unrelated concept.
+Read the lecturer's answers and any teaching_brief.md already present. If the learning goal, student difficulty or desired conceptual change is materially unclear, use ../dreaming-course/SKILL.md to ask the next one or two useful questions and wait. Do not start preflight or invent answers. When context is adequate, propose the design directly.
 
-## Design before illustration
+## Draft from teaching intent
 
-Follow teaching-story.md: learning objective -> mechanism mapping/limitations -> full causal story -> illustrated frames -> explicit academic bridge. Default to one excellent sequence, typically 4–7 frames, expanding for readability. Do not rebuild every lecture slide or create decorative quote introductions. Show named characters, a goal, failed attempt, concrete consequence, changed approach and resolution. The slides' dialogue/narration must carry the whole story.
+Map the lecturer's evidence of misunderstanding to a precise conceptual shift and an observable learning outcome. Use any supplied files to check terminology and technical details, not to dictate the concept or lecture order. Mark unresolved contradictions for the lecturer.
 
-Create in 03_blueprint/:
-- source_map.md: sources/anchors, provenance, selected traditional story or original-fiction label, mechanism mapping, limitations and uncovered concepts.
-- teaching_blueprint.md: full learner-facing story, causal storyboard, prediction question/answer, academic payoff and presenter handoff.
-- image_prompts.md: one numbered section per NEW insertion with all teaching-story.md fields.
-- insertion_plan.json: machine-readable plan defined in teaching-story.md.
+Develop the requested lecture with a motivating problem/story, causal events where appropriate, prediction/discussion questions, an explicit conceptual explanation, practice or transfer, and a check that distinguishes understanding from the original misconception. Show expected answers and presenter transitions. Let the teaching goal determine length and structure.
 
-Check the complete story equals the actual frame passages in order, not a rich hidden story reduced to slogans for illustration. Validate anchors, contiguous sequences, original order and technically meaningful mappings. Run the plugin's scripts/validate_insertions.py on the plan using the verified Python. Word counts are not proof of pedagogical quality: inspect events and explanations yourself. Do not reject text-heavy slides solely for having text.
+For stories follow teaching-story.md: meaningful events and consequences, not slogans. Explain the analogy's mechanism and limits. Read the bundled index and selected traditional texts only if relevant; an original educational story need not be anchored to the library.
 
-Set blueprint_generated true after validation and leave blueprint_approved false.
+Present in chat or save requested Markdown as teaching_brief.md, lecture.md and/or story.md. A lecture can stand on its own without slides. Do not automatically create image_prompts.md, insertion_plan.json or a numbered production directory.
 
-## Review and revision
+## Collaborative revision
 
-Show the full story, mapping, original anchors, insertion count and exact prompts. Distinguish original fiction from traditional material. Ask for changes or permission to generate images and stop here.
+Present the draft, what it is intended to change in students' understanding, and any substantive assumptions. Invite corrections or further lecturer input. Revise affected content without restarting the interview or losing earlier answers.
 
-For feedback, update affected artifacts together, record it in blueprint_review.md, invalidate downstream approvals as specified in the contract, revalidate and present again. This skill also handles later "revise the prompts" requests.
-
-Only after clear professor approval record wording/timestamp, set blueprint_approved true and hand off to dreaming-course-generate-images with approved plan, prompts and exact story text.
+Do not automatically generate images or a PowerPoint after "looks good". Ask which next output they want only when appropriate, or finish if their text-only request is satisfied. If they already requested slides/images, review the content then use the corresponding optional helper. Source-slide insertion requires an explicit request and confirmed anchors; it is never inferred from an uploaded deck.

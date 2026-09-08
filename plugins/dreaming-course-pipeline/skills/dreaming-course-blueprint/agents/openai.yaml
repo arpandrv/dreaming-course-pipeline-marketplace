@@ -1,7 +1,7 @@
 interface:
-  display_name: "Dreaming Course: Blueprint"
-  short_description: "Design and review the narrative teaching flow"
-  default_prompt: "Use $dreaming-course-blueprint to design and iteratively review the sourced teaching blueprint."
+  display_name: "Dreaming Course: Co-design Lecture"
+  short_description: "Draft and revise from the lecturer's answers"
+  default_prompt: "Use $dreaming-course-blueprint to develop a lecture and story from my teaching answers, with optional contextual files."
 
 policy:
   allow_implicit_invocation: false
