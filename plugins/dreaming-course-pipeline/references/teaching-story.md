@@ -1,28 +1,31 @@
-# Make the concept work through the story
+# Write a story learners can enter
 
-## Choose an analogy by its mechanism
+## Start with something happening
 
-Start with the operation or relationship learners need to understand. Match story actions to that mechanism, then identify where the comparison breaks. Shared vocabulary or a general moral is not enough: "cooperation" alone does not explain MVC, and a repeated event is not necessarily recursion.
+Open in a particular place with someone wanting, fearing, noticing or attempting something. Let a disturbance put something at stake. Develop scenes through action, dialogue, sensory detail and consequences; give the reader reasons to care about what happens next.
 
-Give the central character or situation a problem, an attempted solution and consequences that reveal why the concept matters. A failed attempt can expose the original misconception. The resolution should follow from a changed decision or understanding that the reader can trace through the events.
+Allow uncertainty, mistakes, conflicting needs and changes in relationships. The story does not need to unfold as a tidy demonstration of a correct answer. Its ending can resolve an action while leaving a question or image for learners to consider. Avoid attaching a moral that explains what the reader should feel.
 
-Keep the story readable on its own. Put technical mapping and teaching notes alongside it when useful, so the narrative does not become a sequence of disguised curriculum headings.
+## Give metaphor room to work
 
-## Check what the story explains
+Choose a central image, relationship or recurring action that resonates with the learning purpose. Return to it in changed circumstances so its meaning develops through the story. Metaphor can convey how learning feels, how knowledge is shared, or how understanding changes, as well as illuminate a technical concept.
 
-Ask whether a learner could predict what happens when an input, condition or decision changes. If the answer depends only on a moral or a character's personality, strengthen the mechanism.
+Do not require a one-to-one correspondence between characters and concepts. A river need not be a labelled data stream; a character can have motives beyond representing an academic role. Leave some connections implicit so students have something to discover and discuss.
 
-For example:
+For example, a story about returning to unfinished work might include:
 
-- Recursion needs smaller instances of the same problem, a base case and a return to the waiting work.
-- A stack needs actual last-in-first-out operations; depth or layers alone do not establish that.
-- An efficiency comparison needs a defined task, input size and measure of work.
-- An MVC analogy needs to distinguish state and rules, presentation and input handling according to the course's version of the pattern.
+> At each fork, Mara left a stone pointing back. By dusk she had reached the spring, but finding it had not finished the task. On the way down she came to the first stone. Beside it lay the bundle she had been unable to carry further. She lifted it and followed the next mark.
 
-Check subject facts and point out weaknesses in a supplied analogy. Propose changes that improve the explanation, making clear when a source story has been adapted.
+The stones and the return can support a later discussion of memory or suspended work. The passage itself can stay with the experience of finding the way back. This is an original illustrative fragment, not a fixed template or a complete technical explanation.
 
-## Use the story in teaching
+## Use examples as working models
 
-Pause at a consequential decision for students to predict or explain what happens next. Afterward, make the conceptual connection explicit and name the analogy's limits. Follow with an application in a different situation to test whether students can use the concept beyond the story. Include expected answers when preparing teaching notes.
+When the lecturer supplies stories or guides, notice how they establish a place, repeat an image, develop relationships, introduce difficulty and bring earlier events back into meaning. Reuse and adapt those narrative patterns for the new learning context. Examples can guide the writing directly without appearing as quotations or commentary in the story.
 
-For a longer lecture or course, return to earlier decisions and consequences when they help explain a new concept. End when the requested learning problem has been addressed; a story does not need a concluding moral.
+## Connect the story to teaching
+
+Read the draft first for its narrative: are there scenes, stakes and a change the reader can experience? Then check whether its central metaphor opens a useful way into the learning purpose. Strengthen a weak connection through the events or imagery rather than inserting explanatory speeches.
+
+Keep technical accuracy in any accompanying explanation. Where an analogy is used to explain a mechanism, check that it supports the claimed connection and acknowledge its limits in teaching notes. A metaphor that opens discussion need not model a whole algorithm or prove an outcome.
+
+For a requested lecture, place discussion, conceptual explanation and application around the story. Invite learners to interpret what changed or what a recurring image might mean before supplying a mapping. Use prediction or transfer questions when they suit the learning goal; include expected answers when useful. Keep these notes separate so the story can be read on its own.

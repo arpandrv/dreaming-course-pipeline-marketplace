@@ -1,23 +1,23 @@
 {
   "name": "dreaming-course-pipeline",
-  "version": "0.3.0",
-  "description": "Develop story-led lectures and activities around student misconceptions and difficult concepts.",
+  "version": "0.3.1",
+  "description": "Develop teaching stories and story-led lectures through narrative and metaphor, adapted to the learning context.",
   "author": {
     "name": "Dreaming Course Pipeline contributors"
   },
   "skills": "./skills/",
   "interface": {
     "displayName": "Dreaming Course",
-    "shortDescription": "Develop stories that explain difficult concepts.",
-    "longDescription": "Turn student misconceptions and difficult concepts into stories, lectures and activities. Develop ideas conversationally or start from a complete draft, with a direct voice and settings suited to the audience.",
+    "shortDescription": "Develop teaching stories through narrative and metaphor.",
+    "longDescription": "Develop stories with characters, tension, imagery and metaphor to explore difficult concepts and caring for learning. Adapt narrative models to the audience, with an adult voice and teaching notes kept separate from the story.",
     "developerName": "Dreaming Course Pipeline contributors",
     "category": "Productivity",
     "capabilities": [
-      "Student misconceptions and threshold concepts",
-      "Teaching stories and explanatory analogies",
-      "Collaborative lecture and activity design",
-      "Prediction questions and checks of understanding"
+      "Narrative and metaphor for learning",
+      "Student difficulties and threshold concepts",
+      "Adaptable story models and collaborative revision",
+      "Story-led lectures and discussion activities"
     ],
-    "defaultPrompt": "Use $dreaming-course to help me develop a lecture around a concept my students struggle to understand."
+    "defaultPrompt": "Use $dreaming-course to help me develop a teaching story with a strong narrative and metaphor for a concept my students struggle with."
   }
 }
