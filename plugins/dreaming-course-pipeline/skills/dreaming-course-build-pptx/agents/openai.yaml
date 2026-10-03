@@ -1,7 +1,0 @@
-interface:
-  display_name: "Dreaming Course: Export PowerPoint"
-  short_description: "Build a requested deck from a reviewed lecture"
-  default_prompt: "Use $dreaming-course-build-pptx to create the PowerPoint I requested from our reviewed lecture plan."
-
-policy:
-  allow_implicit_invocation: false

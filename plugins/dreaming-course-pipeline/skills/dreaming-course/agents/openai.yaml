@@ -1,7 +1,7 @@
 interface:
-  display_name: "Dreaming Course: Teaching Conversation"
-  short_description: "Develop lectures from your teaching experience"
-  default_prompt: "Use $dreaming-course to help me plan a lecture by asking about my learners, difficult concepts and teaching goals."
+  display_name: "Dreaming Course"
+  short_description: "Develop stories that explain difficult concepts"
+  default_prompt: "Use $dreaming-course to help me develop a lecture around a concept my students struggle to understand."
 
 policy:
   allow_implicit_invocation: true

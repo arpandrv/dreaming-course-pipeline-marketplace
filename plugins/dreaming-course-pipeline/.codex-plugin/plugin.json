@@ -1,24 +1,23 @@
 {
   "name": "dreaming-course-pipeline",
-  "version": "0.2.0+codex.20260908140557",
-  "description": "Lecturer-first story-led teaching design through questions and answers, with optional reference files, illustrations and PowerPoint output.",
+  "version": "0.3.0",
+  "description": "Develop story-led lectures and activities around student misconceptions and difficult concepts.",
   "author": {
     "name": "Dreaming Course Pipeline contributors"
   },
   "skills": "./skills/",
   "interface": {
-    "displayName": "Dreaming Course Pipeline",
-    "shortDescription": "Develop lectures from the lecturer's answers.",
-    "longDescription": "Start a conversation about threshold concepts, misconceptions and learning goals. Co-create lectures, scripts and activities, or build a Living Story through short reviewed episodes and a meaningful ending. Files provide optional context; images and PowerPoints are optional requested outputs, not a mandatory slide pipeline.",
+    "displayName": "Dreaming Course",
+    "shortDescription": "Develop stories that explain difficult concepts.",
+    "longDescription": "Turn student misconceptions and difficult concepts into stories, lectures and activities. Develop ideas conversationally or start from a complete draft, with a direct voice and settings suited to the audience.",
     "developerName": "Dreaming Course Pipeline contributors",
     "category": "Productivity",
     "capabilities": [
-      "Lecturer-led questions and adaptive follow-up",
-      "Threshold concepts and student misconceptions",
-      "Optional files as teaching context",
-      "Collaborative lecture, story and activity design",
-      "Optional illustrations and PowerPoint export"
+      "Student misconceptions and threshold concepts",
+      "Teaching stories and explanatory analogies",
+      "Collaborative lecture and activity design",
+      "Prediction questions and checks of understanding"
     ],
-    "defaultPrompt": "Use $dreaming-course to help me develop a lecture by asking about my students, their difficulties and the concepts I want them to understand. Files are optional context."
+    "defaultPrompt": "Use $dreaming-course to help me develop a lecture around a concept my students struggle to understand."
   }
 }

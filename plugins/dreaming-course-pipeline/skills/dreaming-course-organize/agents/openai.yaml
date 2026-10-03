@@ -1,7 +1,0 @@
-interface:
-  display_name: "Dreaming Course: Organize References"
-  short_description: "Organize selected reference files when requested"
-  default_prompt: "Use $dreaming-course-organize to classify only the reference files I selected without starting lecture production."
-
-policy:
-  allow_implicit_invocation: false

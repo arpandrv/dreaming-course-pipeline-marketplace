@@ -1,7 +1,7 @@
 {
   "name": "dreaming-course-pipeline-marketplace",
   "interface": {
-    "displayName": "Dreaming Course Pipeline"
+    "displayName": "Dreaming Course"
   },
   "plugins": [
     {

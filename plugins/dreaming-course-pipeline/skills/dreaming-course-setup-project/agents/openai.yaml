@@ -1,7 +1,0 @@
-interface:
-  display_name: "Dreaming Course: Save Work"
-  short_description: "Save teaching work without a compulsory pipeline"
-  default_prompt: "Use $dreaming-course-setup-project to save our teaching work in a local folder and preserve any selected sources."
-
-policy:
-  allow_implicit_invocation: false

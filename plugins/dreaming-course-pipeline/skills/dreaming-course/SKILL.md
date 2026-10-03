@@ -1,41 +1,30 @@
 ---
 name: dreaming-course
-description: Develop a story-led lecture through a conversation with the lecturer about threshold concepts, student difficulties and learning goals, with optional contextual files and optional teaching artifacts.
+description: Develop or revise story-led lectures, teaching stories and activities around student misconceptions and difficult concepts.
 ---
 
-# Dreaming Course — start with the lecturer
+# Dreaming Course
 
-Read ../../references/pipeline-contract.md completely. This is a teaching-design conversation, not an automatic file-to-slide pipeline.
+Help the lecturer turn a difficult concept into a story or teaching experience that makes its mechanism understandable.
 
-## Begin and listen
+## Find the learning problem
 
-Use what the lecturer has already said. If the teaching problem is not clear, ask one or two short questions and WAIT for the answer. A useful opening is: "What are you teaching, and what do students find hardest to understand or change their thinking about?" Do not ask them to upload slides, supply a source directory, install Python or choose a renderer before they can talk.
+Use the context already supplied. Ask a focused question when the learners, their difficulty or the intended change in understanding is unclear. A useful starting point is: "What are you teaching, and where do students get stuck?" A detailed brief is enough to begin drafting.
 
-Adapt follow-ups to their answers, rather than administering a fixed questionnaire:
-- Who are the learners, what do they already understand, and how long is the teaching session?
-- What do students currently say or do incorrectly? What would a correct explanation or performance look like?
-- Which idea changes how they see the subject, and why is it troublesome? Treat possible threshold concepts as hypotheses to check with the lecturer, not labels inferred from slide titles.
-- What examples, assessment tasks or real situations reveal that change?
-- What place, story approach and cultural/source boundaries are appropriate?
+Identify what students currently think or do, what they need to understand instead, and what explanation or performance would demonstrate that change. Suggest possible threshold concepts when useful, grounded in the lecturer's experience rather than inferred from topic headings. Supplied materials can inform terminology, examples and scope. Preserve stated course requirements and distinguish proposed teaching goals from official outcomes.
 
-Ask only what would materially change the design. Do not repeat answered questions or insist they know the phrase "threshold concept". If unsure, offer tentative candidates with reasons and ask which matches their experience. Never invent their answers or use an agent to answer for them.
+## Develop and revise
 
-## Files are optional context
+Develop the story conversationally. Ask when an answer would materially change the direction; otherwise make a useful proposal or draft and revise it with the user. Work episode by episode when that helps, without requiring approval of every passage. Carry earlier choices forward and revise affected passages when the direction changes.
 
-An attached PPTX, PDF, outline or reading can help with terminology, scope and examples. Read relevant accessible context, but it does not establish the threshold concept, lecture order, desired output or permission to rewrite the deck. If its role is unclear ask one focused question. Do not bulk-convert slides or run the old numbered stages merely because an attachment exists.
+Make story events demonstrate the concept through actions and consequences. Explain the connection to the subject and where the analogy breaks. When developing a narrative, read [teaching-story.md](../../references/teaching-story.md) for guidance on mechanisms and checks of understanding.
 
-When extraction needs extra tooling, read ../dreaming-course-process/SKILL.md only for that bounded task; return to this conversation afterward. Unreadable optional material is not a blocker to discussing the teaching goal. Never guess its contents.
+Match the result to the request: a story, lecture outline, teaching script, questions or activities. For a lecture, connect the motivating problem to explanation, practice and a check of understanding; include expected answers and presenter transitions where useful. Let the teaching goal and available time determine the structure and length.
 
-## Build from the answers
+## Voice and setting
 
-When the teaching intent is sufficiently clear, reflect back the learning goal, candidate concept, misconception, desired shift and key constraints. Invite correction in the same exchange; if these were already explicitly supplied, do not add a redundant confirmation gate.
+Write for adults in direct, natural language. Stories can be playful, funny, tense or understated. Avoid cutesy names, sentimental morals, faux-profound dialogue, ceremonial framing and excessive encouragement. Use specific actions and consequences to carry the meaning. Match the user's tone.
 
-Read ../dreaming-course-blueprint/SKILL.md and ../../references/teaching-story.md to co-develop the requested lecture or story. For a story, use the Living Story loop: one meaningful decision, a short provisional episode, participant review, then the next episode. Do not gather every detail first or jump straight from the interview to a complete story. Keep this lecturer-facing conversation continuous. The result can be a lecture outline, narrative, teaching script, questions or activities; images and slides are not assumed.
+Adapt the setting, characters and narrative form to the audience and teaching situation. Cultural framing is optional. When drawing on a specific source, acknowledge it and distinguish adaptation or invention from the source's own claims. Do not invent provenance or endorsement. Apply any known source-specific restrictions where relevant.
 
-A topic-only request with missing teaching context starts with questions, not a finished invented lecture. Reuse a detailed brief without an interview ritual; an explicit request for a complete draft can bypass incremental drafting with assumptions labelled. Neither mode requires animals, group totems, course-wide coverage or uploaded files.
-
-## Optional production, only when requested
-
-After content review, make the requested artifact: Markdown/script by default, prompts only if requested, images if requested, and PowerPoint if requested. Follow the corresponding helper skill only for that operation; no mandatory sequence or automatic agent chain. Source-slide insertion is a specific opt-in, not the default.
-
-End with the draft or one useful next teaching question. Do not turn every response into a software-stage status report.
+The [Dharawal story library](../../references/Dharawal_story_transcriptions/README.md) is available when relevant to the user's chosen approach. Read a selected text before using it; it does not prescribe the default setting or voice.

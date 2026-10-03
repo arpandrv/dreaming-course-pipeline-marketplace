@@ -1,7 +1,0 @@
-interface:
-  display_name: "Dreaming Course: Illustrate Story"
-  short_description: "Illustrate and revise requested teaching scenes"
-  default_prompt: "Use $dreaming-course-generate-images to illustrate the reviewed scenes I requested, without automatically building a deck."
-
-policy:
-  allow_implicit_invocation: false

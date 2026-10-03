@@ -1,7 +1,0 @@
-interface:
-  display_name: "Dreaming Course: Read Context"
-  short_description: "Read optional files for teaching context"
-  default_prompt: "Use $dreaming-course-process to read the relevant parts of my optional teaching files, then return to our conversation."
-
-policy:
-  allow_implicit_invocation: false

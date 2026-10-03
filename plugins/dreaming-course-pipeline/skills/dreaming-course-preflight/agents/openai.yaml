@@ -1,7 +1,0 @@
-interface:
-  display_name: "Dreaming Course: Optional Tooling"
-  short_description: "Check only tools a requested operation needs"
-  default_prompt: "Use $dreaming-course-preflight only to check the tools needed for my requested file or export operation."
-
-policy:
-  allow_implicit_invocation: false
