@@ -1,6 +1,6 @@
 {
   "name": "dreaming-course-pipeline",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "description": "Develop teaching stories and story-led lectures through narrative and metaphor, adapted to the learning context.",
   "author": {
     "name": "Dreaming Course Pipeline contributors"
@@ -9,7 +9,7 @@
   "interface": {
     "displayName": "Dreaming Course",
     "shortDescription": "Develop teaching stories through narrative and metaphor.",
-    "longDescription": "Develop stories with characters, tension, imagery and metaphor to explore difficult concepts and caring for learning. Adapt narrative models to the audience, with an adult voice and teaching notes kept separate from the story.",
+    "longDescription": "Develop an overarching teaching story set outside a fixed historical time, using a shared landscape, metaphor and animal characters to make threshold concepts memorable. Extend the story as learning develops, with an adult voice and teaching notes kept separate.",
     "developerName": "Dreaming Course Pipeline contributors",
     "category": "Productivity",
     "capabilities": [

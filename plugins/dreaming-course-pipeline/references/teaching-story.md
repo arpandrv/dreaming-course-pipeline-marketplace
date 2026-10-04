@@ -1,31 +1,41 @@
-# Write a story learners can enter
+# Build a story learners can return to
+
+## Establish a learning landscape
+
+Use an overarching narrative to introduce learners to the course's ways of thinking and caring for learning. Give its key threshold concepts memorable places, relationships or events within a coherent landscape. The story can cover a course or process and grow as learners encounter more of it.
+
+Set the Dreaming Story outside a fixed historical time. This can be a familiar place imagined differently: a campus, river, woodland or another environment that suits the lecturer's metaphors. An undated setting is enough; a stock ancient opening or ceremonial voice is unnecessary.
+
+Develop three connected choices with the lecturer: the kind of place, a shared metaphor that can hold several concepts, and animals whose responses express the people and learning behaviours in that environment. Reuse choices already supplied and offer concrete possibilities where helpful. Adapt the approach if the lecturer prefers other characters or a different setting.
 
 ## Start with something happening
 
-Open in a particular place with someone wanting, fearing, noticing or attempting something. Let a disturbance put something at stake. Develop scenes through action, dialogue, sensory detail and consequences; give the reader reasons to care about what happens next.
+Open with someone wanting, fearing, noticing or attempting something. Let a disturbance put something at stake. Develop scenes through action, dialogue, sensory detail and consequences; give the reader reasons to care about what happens next.
 
-Allow uncertainty, mistakes, conflicting needs and changes in relationships. The story does not need to unfold as a tidy demonstration of a correct answer. Its ending can resolve an action while leaving a question or image for learners to consider. Avoid attaching a moral that explains what the reader should feel.
+Let the animals differ in what they notice, attempt, misunderstand and learn from one another. Their actions and the environmental processes should suggest the learning indicators. Keep labels such as "critical thinking" or "collaboration" out of the narration unless the lecturer requests explicit explanation. Characters need motives and relationships beyond representing academic roles.
 
-## Give metaphor room to work
+Allow uncertainty, mistakes and conflicting needs. The story need not unfold as a tidy demonstration of the correct answer. Its ending can resolve an action while leaving an image or question for learners to consider. Let emotion arise from what characters do and risk, without attaching a sentimental moral.
 
-Choose a central image, relationship or recurring action that resonates with the learning purpose. Return to it in changed circumstances so its meaning develops through the story. Metaphor can convey how learning feels, how knowledge is shared, or how understanding changes, as well as illuminate a technical concept.
+## Extend one metaphor
 
-Do not require a one-to-one correspondence between characters and concepts. A river need not be a labelled data stream; a character can have motives beyond representing an academic role. Leave some connections implicit so students have something to discover and discuss.
+Choose a central image, relationship or environmental process broad enough to support several threshold concepts. Its parts can carry different meanings while remaining part of the same world. Return to familiar features in changed circumstances so the metaphor deepens through the story. Leave connections for learners to discover rather than explaining each one as it appears.
 
-For example, a story about returning to unfinished work might include:
+A river can provide a shared landscape of movement, obstruction, returning, storage and different routes. Connected waterholes, a narrow stream and a turning current can become recognisable places that later episodes revisit. Develop what the animals need to do in those places and what happens when they try.
 
-> At each fork, Mara left a stone pointing back. By dusk she had reached the spring, but finding it had not finished the task. On the way down she came to the first stone. Beside it lay the bundle she had been unable to carry further. She lifted it and followed the next mark.
+A tree can provide another shared landscape: a trunk, branching paths, stored resources and food that animals seek. Returning to the same tree can reveal new questions about where resources accumulate, how routes differ and how a search changes when there is an order to the branches. Use these river and tree patterns when they fit; they are starting points rather than a required cast or plot.
 
-The stones and the return can support a later discussion of memory or suspended work. The passage itself can stay with the experience of finding the way back. This is an original illustrative fragment, not a fixed template or a complete technical explanation.
+## Let the story grow
 
-## Use examples as working models
+Establish a memorable base story before adding every course detail. As learning develops, insert episodes, encounters or discoveries at existing features, extend the metaphor and bring earlier choices back into meaning. Preserve continuity while revising passages when needed. Growth can happen within an earlier scene as well as after the ending; avoid a disconnected miniature story for each topic.
 
-When the lecturer supplies stories or guides, notice how they establish a place, repeat an image, develop relationships, introduce difficulty and bring earlier events back into meaning. Reuse and adapt those narrative patterns for the new learning context. Examples can guide the writing directly without appearing as quotations or commentary in the story.
+Use the current story as the shared reference during revision. A request for a short story can still end at its requested scope; future extension is a possibility rather than a compulsory course-wide task.
 
-## Connect the story to teaching
+## Keep teaching notes alongside the narrative
 
-Read the draft first for its narrative: are there scenes, stakes and a change the reader can experience? Then check whether its central metaphor opens a useful way into the learning purpose. Strengthen a weak connection through the events or imagery rather than inserting explanatory speeches.
+Read the draft first for scenes, stakes, imagery and change. Then check whether its central metaphor opens a useful way into the learning purpose. Strengthen weak connections through events and imagery rather than explanatory speeches.
 
-Keep technical accuracy in any accompanying explanation. Where an analogy is used to explain a mechanism, check that it supports the claimed connection and acknowledge its limits in teaching notes. A metaphor that opens discussion need not model a whole algorithm or prove an outcome.
+Use supplied examples as working models for setting, pacing, repetition, relationships and metaphor. Adapt their construction directly without inserting quotations or source acknowledgments into the generated story by default.
 
-For a requested lecture, place discussion, conceptual explanation and application around the story. Invite learners to interpret what changed or what a recurring image might mean before supplying a mapping. Use prediction or transfer questions when they suit the learning goal; include expected answers when useful. Keep these notes separate so the story can be read on its own.
+Check technical claims in the design process and any accompanying explanation. A returning current alone does not establish recursion, and a natural tree need not obey a heap or search-tree rule. When a specific mechanism matters, give the fictional situation the needed behaviour and explain the connection accurately in teaching notes. A metaphor that opens discussion need not model an entire algorithm.
+
+For a requested lecture, invite learners to interpret actions and recurring images before supplying a mapping. Place conceptual explanation, prediction or application around the story when useful, with expected answers where appropriate. Keep those notes separate so the narrative can be read on its own.
