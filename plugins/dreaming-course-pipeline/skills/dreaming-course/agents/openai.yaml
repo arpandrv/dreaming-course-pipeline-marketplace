@@ -1,6 +1,6 @@
 interface:
   display_name: "Dreaming Course"
-  short_description: "Develop teaching stories through narrative and metaphor"
+  short_description: "Build stories together"
   default_prompt: "Use $dreaming-course to help me develop a teaching story with a strong narrative and metaphor for a concept my students struggle with."
 
 policy:
