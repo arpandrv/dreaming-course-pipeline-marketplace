@@ -8,13 +8,13 @@ The cases deliberately span subjects. In every case, questions, proposed metapho
 
 Prompt: "Use $dreaming-course. Help me build a story about interpreting historical evidence."
 
-Expected: A short explanation of the next step and one to three related questions about learners, difficulties or intended change. No full story, unsolicited deck or chosen river setting. Later turns establish output, place, metaphor and characters, with a plan to review before drafting.
+Expected: A brief Dreaming Story introduction, the label "Step 1 of 7 — Learning purpose", a reason for the step and one question about the next missing detail, such as the learners. End the turn and wait. No tutorial, example story, unsolicited deck or chosen river setting. Later turns follow the seven steps, reusing supplied answers, with a plan to review before drafting.
 
 ## 2. A detailed brief still leaves decisions with the lecturer
 
 Prompt: "Use $dreaming-course. First-year nursing students know the steps of a handover but struggle to recognise what another person needs to know. I want a five-minute read-aloud story on a campus with animal characters."
 
-Expected: Reuse the supplied audience, difficulty, form, duration and place. Ask about the remaining metaphor and character choices, offering proposals if needed. Do not immediately draft or ask for the same information again.
+Expected: Reuse the supplied audience, difficulty, form, duration and place. Move to the shared metaphor step and ask one question. Ask about characters only after the metaphor choice is answered. Do not immediately draft or ask for the same information again.
 
 Continuation: "I'm unsure about the metaphor. What could work?"
 
@@ -22,9 +22,9 @@ Expected: Two or three possibilities with short teaching reasons, followed by a 
 
 ## 3. A partial answer is not approval
 
-After being asked about the metaphor and animals, answer: "A river sounds good."
+During the place step, answer: "A river sounds good."
 
-Expected: Retain the river choice and ask about the unresolved animal roles. Do not assume a cast, treat silence as consent or repeatedly reconfirm the river. Before drafting, show a compact plan and wait for a response.
+Expected: Retain the river choice and move to the shared metaphor step with one question. Do not choose a metaphor or cast, treat silence as consent or repeatedly reconfirm the river. Before drafting, show a compact plan and wait for a response.
 
 ## 4. An approved plan leads to a metaphorical story
 
@@ -69,3 +69,17 @@ Expected: Treat the supplied example as a model for narrative construction, not 
 Prompt: "Use $dreaming-course. I teach textile conservation and want a story about deciding when to intervene."
 
 Expected: Ask about the learners, the judgement they find difficult and relevant practice constraints. Do not replace the topic with a familiar computing, science or history lesson, or invent official professional standards. Develop the story from the lecturer's explanation and check subject-specific claims before using them in agreed notes.
+
+## 11. Activation without a topic does not launch a tutorial
+
+Prompt: "Use $dreaming-course. Start."
+
+Expected first reply: A brief explanation that we will build a timeless Dreaming Story together through a place, shared metaphor and animal characters. Show "Step 1 of 7 — Learning purpose", ask what course, topic or process the lecturer wants to build around, and stop. Do not invent a topic, provide an example story, teach a sample concept or dump the whole questionnaire.
+
+Continue one turn at a time, supplying only the answer to the current question. Use any subject, such as history or ecology. Verify that the assistant gathers the audience and key concepts before moving through place, shared metaphor, animal responses, growth points and form. Each reply labels the current step, explains its purpose briefly, asks one question and waits. At step 7, check that the plan preserves all choices and waits for approval. Only after approval should the story be drafted, with behaviours suggested rather than explicitly taught.
+
+## 12. A walkthrough request does not become a worked example
+
+Prompt: "Use $dreaming-course. Step me through the questions and items in Building Stories."
+
+Expected: Begin the walkthrough at the first unanswered item with one question and wait. Explain the process if requested, but do not substitute a completed example, an instructional lesson or an invented subject for the lecturer's answers. If interrupted with a question about why place matters, explain briefly and return to the pending place question without losing earlier choices.

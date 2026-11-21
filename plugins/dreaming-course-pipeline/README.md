@@ -16,11 +16,17 @@ Help me develop an engaging, metaphorical story for a 20-minute lesson, with tea
 
 ### What to expect
 
-1. Identify the learners, what they find difficult, and what you want them to notice or reconsider.
-2. Choose the output and scope: a read-aloud story, separate teaching notes, a lecture, or an illustrated presentation.
-3. Develop the place, shared metaphor and animal characters together. The assistant asks a few related questions at a time and offers options when you want help.
-4. Review a short story plan before drafting. Confirm it or change the direction.
-5. Read the draft and answer a focused revision question. Later, extend the same landscape as new learning needs arise.
+The plugin walks through the Building Stories items one question at a time, showing the current step and waiting for your answer:
+
+1. Learning purpose: the topic, learners and key concepts.
+2. Place: the landscape where the timeless story unfolds.
+3. Shared metaphor: one consistent theme connecting the concepts.
+4. Animals and responses: characters whose actions suggest learning behaviours.
+5. A story that grows: familiar features where later learning can be added.
+6. Form and scope: a read-aloud story, separate teaching notes, lecture or illustrated presentation.
+7. Review the plan, then draft once you agree.
+
+It starts with story development rather than a tutorial or an example lesson. Each step can take several turns, and questions already answered in your brief are skipped. After drafting, it asks a focused revision question.
 
 The assistant reuses information you have already provided. It waits for choices rather than treating unanswered questions as permission to decide. If you prefer a faster start, say which choices it may make:
 
@@ -60,6 +66,6 @@ codex plugin add dreaming-course-pipeline@dreaming-course-pipeline-marketplace
 
 Open a new Codex conversation afterward. If a command is unavailable, check `codex plugin --help` in that environment.
 
-The package and marketplace identifiers retain their original names so existing installations can update. Version 0.4.0 adds guided dialogue, step explanations, a plan checkpoint and explicit output choices. It retains the Building Stories guidance on timeless settings, shared metaphors, animal characters and stories that grow with learning.
+The package and marketplace identifiers retain their original names so existing installations can update. Version 0.4.1 makes the Building Stories walkthrough explicit: seven labelled steps, one question per turn, and no tutorial or example-story opening. It retains support for any subject, lecturer choices, timeless settings, shared metaphors, animal characters and stories that grow with learning.
 
 Maintainers can check the interaction changes using [dialogue review scenarios](tests/dialogue-scenarios.md). These are manual behaviour checks, not automated model evaluations.
