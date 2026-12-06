@@ -1,6 +1,6 @@
 {
   "name": "dreaming-course-pipeline",
-  "version": "0.4.1",
+  "version": "0.5.0",
   "description": "Develop teaching stories and story-led lectures for any subject through guided dialogue, narrative and metaphor, with the lecturer choosing the direction and output.",
   "author": {
     "name": "Dreaming Course Pipeline contributors"
@@ -9,7 +9,7 @@
   "interface": {
     "displayName": "Dreaming Course",
     "shortDescription": "Build stories together",
-    "longDescription": "Develop an overarching Dreaming Story for any subject through the Building Stories walkthrough. Ask one question at a time through seven labelled steps: learning purpose, place, shared metaphor, animal responses, growth, output and plan review. Wait for the lecturer's answers before drafting. Set stories outside a fixed historical time and extend them as learning develops, with an adult voice and teaching notes kept separate. Plan illustrated presentations when requested, using the tools available in the host.",
+    "longDescription": "Develop a teaching story through seven lecturer-led steps. Use the chosen place, local animals and landscape features to show each agreed concept through action and consequences. Revise the scene when a concept is missing. The default output is a read-aloud story with simple icon-style illustrations when available. Teaching notes and slides are available on request.",
     "developerName": "Dreaming Course Pipeline contributors",
     "category": "Productivity",
     "capabilities": [

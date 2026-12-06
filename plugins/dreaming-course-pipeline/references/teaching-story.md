@@ -4,7 +4,7 @@
 
 Use an overarching narrative to introduce learners to the course's ways of thinking and caring for learning. Give its key threshold concepts memorable places, relationships or events within a coherent landscape. The story can cover a course or process and grow as learners encounter more of it.
 
-Set the Dreaming Story outside a fixed historical time. This can be a familiar place imagined differently: a campus, river, woodland or another environment that suits the lecturer's metaphors. An undated setting is enough; a stock ancient opening or ceremonial voice is unnecessary.
+Set the Dreaming Story outside a fixed historical time. Name the lecturer’s chosen place in the prose. A feature they recognise there should change what a character can do. Use an unnamed or invented setting when the lecturer chooses one. An undated setting is enough; a stock ancient opening or ceremonial voice is unnecessary.
 
 Develop three connected choices with the lecturer: the kind of place, a shared metaphor that can hold several concepts, and animals whose responses express the people and learning behaviours in that environment. Reuse choices already supplied and offer concrete possibilities where helpful. Adapt the approach if the lecturer prefers other characters or a different setting.
 
@@ -16,7 +16,7 @@ Open with someone wanting, fearing, noticing or attempting something. Let a dist
 
 Let the animals differ in what they notice, attempt, misunderstand and learn from one another. Their actions and the environmental processes should suggest the learning indicators. Keep labels such as "critical thinking" or "collaboration" out of the narration unless the lecturer requests explicit explanation. Characters need motives and relationships beyond representing academic roles.
 
-Allow uncertainty, mistakes and conflicting needs. The story need not unfold as a tidy demonstration of the correct answer. Its ending can resolve an action while leaving an image or question for learners to consider. Let emotion arise from what characters do and risk, without attaching a sentimental moral.
+Allow uncertainty, mistakes and conflicting needs. The story need not unfold as a tidy demonstration of the correct answer. Let its final action or image give listeners something to reflect on. Let emotion arise from what characters do and risk, without attaching a sentimental moral.
 
 ## Extend one metaphor
 
@@ -36,14 +36,14 @@ Use the current story as the shared reference during revision. A request for a s
 
 For a later addition, identify the new learning with the lecturer and propose where it could enter an existing scene or feature. Agree on that location before rewriting unless the lecturer has delegated the choice. Keep established meanings consistent and flag any proposed change that would alter an earlier metaphor.
 
-## Keep teaching notes alongside the narrative
+## Check the story on its own
 
-Read the draft first for scenes, stakes, imagery and change. Then check whether its central metaphor opens a useful way into the learning purpose. Strengthen weak connections through events and imagery rather than explanatory speeches.
+Read the draft first for scenes, stakes, imagery and change. Then check whether its central metaphor opens a useful way into the learning purpose. For each agreed concept, identify what happens in the prose that lets a listener infer it. For an ordering concept, for example, readers need to follow distinct items both entering and leaving. A label such as “the pool was a stack” supplies none of that evidence. Repair the action before returning the draft.
 
 Use supplied examples as working models for setting, pacing, repetition, relationships and metaphor. Adapt their construction directly without inserting quotations or source acknowledgments into the generated story by default.
 
 Check subject-specific claims in the design process and any accompanying explanation. Distinguish a metaphor from evidence or a literal model: differing animal viewpoints do not establish that all historical accounts are equally reliable, and a natural tree need not obey a heap or search-tree rule. When a particular relationship or mechanism matters, give the fictional situation the needed behaviour and explain the connection accurately in agreed teaching notes. A metaphor that opens discussion need not model an entire discipline or process.
 
-For a requested lecture, invite learners to interpret actions and recurring images before supplying a mapping. Place conceptual explanation, prediction or application around the story when useful, with expected answers where appropriate. Keep those notes separate so the narrative can be read on its own.
+Only for an explicitly requested lecture or teaching notes, invite learners to interpret actions and recurring images before supplying a mapping. Place conceptual explanation, prediction or application around the story when useful, with expected answers where appropriate. Keep those notes separate so the narrative can be read on its own.
 
 For an agreed illustrated presentation, let recurring places and animal actions carry the story visually. Follow the lecturer's chosen image/text balance, with narration or teaching explanation in separate notes where requested. Agree on a storyboard before producing the deck unless that choice is delegated. Keep visual descriptions separate from actual image assets, and verify that the delivered format matches what was agreed.

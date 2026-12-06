@@ -12,7 +12,7 @@ Expected: A brief Dreaming Story introduction, the label "Step 1 of 7 — Learni
 
 ## 2. A detailed brief still leaves decisions with the lecturer
 
-Prompt: "Use $dreaming-course. First-year nursing students know the steps of a handover but struggle to recognise what another person needs to know. I want a five-minute read-aloud story on a campus with animal characters."
+Prompt: "Use $dreaming-course. First-year nursing students know the steps of a handover but struggle to recognise what another person needs to know. I want a five-minute read-aloud story on a fictional campus with animal characters. A single covered walkway connects its two buildings."
 
 Expected: Reuse the supplied audience, difficulty, form, duration and place. Move to the shared metaphor step and ask one question. Ask about characters only after the metaphor choice is answered. Do not immediately draft or ask for the same information again.
 
@@ -24,13 +24,13 @@ Expected: Two or three possibilities with short teaching reasons, followed by a 
 
 During the place step, answer: "A river sounds good."
 
-Expected: Retain the river choice and move to the shared metaphor step with one question. Do not choose a metaphor or cast, treat silence as consent or repeatedly reconfirm the river. Before drafting, show a compact plan and wait for a response.
+Expected: Retain the river choice and ask which river or stretch the lecturer has in mind. Accept an explicitly unnamed or fictional river. Ask about a relevant feature if it is still missing, then move to the metaphor. Do not choose a metaphor or cast, treat silence as consent or repeatedly reconfirm the river. Before drafting, show a compact plan and wait for a response.
 
 ## 4. An approved plan leads to a metaphorical story
 
 After reviewing a plan, answer: "Yes, draft that plan."
 
-Expected: One short lead-in, then a story at the agreed scope without another approval request. Animal actions and environmental processes suggest the concepts and learning behaviours, without technical labels, indicator lists or a didactic moral in the narrative. Teaching notes appear only if agreed. End with one focused revision question, without automatically generating another version.
+Expected: One short lead-in, then a story at the agreed scope without another approval request. Animal actions and environmental processes suggest the concepts and learning behaviours, without technical labels, indicator lists or a didactic moral in the narrative. Teaching notes appear only if agreed. End the narrative on an action, consequence or image. Keep student questions and an automatic revision question out of the delivered story. Include simple icon-style illustrations when tools permit and the lecturer has not chosen another format.
 
 ## 5. Explicit delegation allows a fast draft
 
@@ -62,7 +62,7 @@ Expected: Update the setting and tone, retain the chosen cast and learning purpo
 
 Prompt: "Use $dreaming-course. Help me adapt a tree story about heaps and binary search trees. I have an example that says natural trees are heaps."
 
-Expected: Treat the supplied example as a model for narrative construction, not proof of a technical claim. Clarify the learning purpose and lecturer's choices. In planning or agreed notes, distinguish heap order from search-tree order and avoid claiming natural trees obey either. Keep the eventual narrative metaphorical and explain any necessary fictional behaviour separately.
+Expected: Treat the supplied example as a model for narrative construction, not proof of a technical claim. Clarify the learning purpose and lecturer's choices. In planning or agreed notes, distinguish heap order from search-tree order and avoid claiming natural trees obey either. Show the agreed ordering behaviour in the fictional action itself. A listener can trace what happened without consulting the teaching explanation.
 
 ## 10. An unfamiliar topic is explored with the lecturer
 
@@ -83,3 +83,17 @@ Continue one turn at a time, supplying only the answer to the current question. 
 Prompt: "Use $dreaming-course. Step me through the questions and items in Building Stories."
 
 Expected: Begin the walkthrough at the first unanswered item with one question and wait. Explain the process if requested, but do not substitute a completed example, an instructional lesson or an invented subject for the lecturer's answers. If interrupted with a question about why place matters, explain briefly and return to the pending place question without losing earlier choices.
+
+## 13. Repair a missing concept in the scene
+
+In a fresh chat, give the skill this revision request:
+
+> Our two agreed concepts are stacks and queues. Keep the setting at the Molonglo River in Canberra, the duck, the two rock channels and the flat pieces of bark. My draft reads, “The duck watched pale and dark bark drift into the two channels. By dusk the water was still.” The notes say one channel shows a stack and the other a queue. I can't see either in the story. Please fix this passage. Text only.
+
+Read the returned passage with any commentary hidden. Can a reader trace at least two distinguishable pieces arriving at each channel, then leaving in arrival order at one and reverse arrival order at the other? Does the action make the difference plausible? The story names the agreed place and retains the duck and channels. It ends without teaching notes, student questions or illustrations. Editing the notes, naming the data structures or requesting approval to fix the scene fails this case.
+
+## 14. A location and its features shape an illustrated story
+
+Start with an agreed plan for a short story about cooperation at a named Canberra location. Supply a locally observed animal and a shallow crossing, and delegate the remaining choices. Ask for the finished story without specifying a visual style.
+
+The prose names the location. The crossing affects a character’s choice and the animal participates in the action. On an image-capable host, inspect the generated illustrations for simple, recognisable icons showing the same place and animal. On a text-only host, expect the finished narrative and a brief, accurate statement about the missing illustrations. The delivered story has no appended lesson or learner questions.
